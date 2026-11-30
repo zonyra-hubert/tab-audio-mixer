@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Audio devices | Tab Audio Mixer</title>
+    <link rel="stylesheet" href="./devices.css" />
+    <script type="module" src="./devices.ts"></script>
+  </head>
+  <body>
+    <main>
+      <h1>Show your audio devices</h1>
+      <p>
+        Chrome hides speakers and headphones from extensions until you allow microphone access once. It has no separate
+        permission for speakers.
+      </p>
+      <p>The microphone is switched off as soon as you answer. Nothing is recorded.</p>
+      <button type="button" id="allow">Allow access</button>
+      <p id="status" role="status"></p>
+      <ul id="list"></ul>
+    </main>
+  </body>
+</html>

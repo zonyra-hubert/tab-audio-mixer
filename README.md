@@ -2,6 +2,8 @@
 
 A Chrome extension (Manifest V3) that gives every tab its own volume, EQ and loudness control, and turns other tabs down while someone speaks in a call.
 
+There is also a [desktop app for Ubuntu](linux/README.md) that does the same for every app, not only browser tabs.
+
 ## Features
 
 - **Volume** from 0% to 300% per tab, with quick mute

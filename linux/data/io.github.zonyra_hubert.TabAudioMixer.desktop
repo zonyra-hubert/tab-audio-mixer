@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Tab Audio Mixer
+Comment=Volume, EQ and output devices for every app
+Exec=tab-audio-mixer
+Icon=io.github.zonyra_hubert.TabAudioMixer
+Categories=AudioVideo;Audio;Mixer;GTK;
+Keywords=volume;sound;equalizer;speakers;headphones;
+StartupNotify=true
+DBusActivatable=false
